@@ -1,4 +1,4 @@
-const VERSION = '2026.12.26-18';
+const VERSION = '2026.12.27-1';
 const AD = 'giresun28-' + VERSION;
 const DOSYA = ['./', './index.html', './manifest.webmanifest', './insan-veri.js', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(DOSYA.map(u => new Request(u, {cache: 'reload'}))))); });
